@@ -1,0 +1,7 @@
+# 统一换行，避免 Windows 提交把 CRLF 写进仓库
+* text=auto
+
+# PowerShell 脚本在 Windows 上保持 CRLF，其余文本用 LF
+*.ps1 text eol=crlf
+*.md  text eol=lf
+*.svg text eol=lf

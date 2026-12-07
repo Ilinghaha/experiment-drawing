@@ -1,5 +1,8 @@
-# 渲染产物与本地杂项
+# 渲染产物：根目录里的临时出图不提交，docs/ 下的预览图需要提交
 *.png
+!docs/*.png
+
+# 本地杂项
 *.tmp
 Thumbs.db
 .DS_Store

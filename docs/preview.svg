@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#FFFFFF"/>
+
+<!-- 系统边界 -->
+<rect x="200" y="40" width="560" height="520" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="480" y="72" font-family="Microsoft YaHei" font-size="18" text-anchor="middle" fill="#000">图书馆借阅系统</text>
+
+<!-- 参与者：读者 -->
+<circle cx="110" cy="180" r="11" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="110" y1="191" x2="110" y2="225" stroke="#000" stroke-width="1.2"/>
+<line x1="88" y1="200" x2="132" y2="200" stroke="#000" stroke-width="1.2"/>
+<line x1="110" y1="225" x2="92" y2="248" stroke="#000" stroke-width="1.2"/>
+<line x1="110" y1="225" x2="128" y2="248" stroke="#000" stroke-width="1.2"/>
+<text x="82" y="186" font-family="Microsoft YaHei" font-size="16" text-anchor="end" fill="#000">读者</text>
+
+<!-- 参与者：管理员 -->
+<circle cx="830" cy="382" r="11" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="830" y1="393" x2="830" y2="427" stroke="#000" stroke-width="1.2"/>
+<line x1="808" y1="402" x2="852" y2="402" stroke="#000" stroke-width="1.2"/>
+<line x1="830" y1="427" x2="812" y2="450" stroke="#000" stroke-width="1.2"/>
+<line x1="830" y1="427" x2="848" y2="450" stroke="#000" stroke-width="1.2"/>
+<text x="830" y="476" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">管理员</text>
+
+<!-- 用例：左列 -->
+<ellipse cx="380" cy="140" rx="100" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="380" y="146" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">查询图书</text>
+
+<ellipse cx="380" cy="250" rx="100" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="380" y="256" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">借阅图书</text>
+
+<ellipse cx="380" cy="360" rx="100" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="380" y="366" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">归还图书</text>
+
+<!-- 用例：右列 -->
+<ellipse cx="650" cy="250" rx="95" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="650" y="256" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">验证读者资格</text>
+
+<ellipse cx="650" cy="450" rx="95" ry="30" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="650" y="456" font-family="Microsoft YaHei" font-size="16" text-anchor="middle" fill="#000">维护图书信息</text>
+
+<!-- 关联 -->
+<line x1="132" y1="196" x2="280" y2="140" stroke="#000" stroke-width="1.1"/>
+<line x1="132" y1="200" x2="280" y2="250" stroke="#000" stroke-width="1.1"/>
+<line x1="132" y1="204" x2="280" y2="360" stroke="#000" stroke-width="1.1"/>
+<line x1="808" y1="405" x2="745" y2="450" stroke="#000" stroke-width="1.1"/>
+
+<!-- «include»：借阅图书 → 验证读者资格 -->
+<line x1="480" y1="250" x2="555" y2="250" stroke="#000" stroke-width="1.1" stroke-dasharray="6 4"/>
+<polyline points="543,244 555,250 543,256" fill="none" stroke="#000" stroke-width="1.1"/>
+<text x="517" y="242" font-family="Microsoft YaHei" font-size="13" text-anchor="middle" fill="#000">«include»</text>
+</svg>

@@ -1,6 +1,12 @@
 # 实验画图 · experiment-drawing
 
+An agent skill that turns Chinese course-assignment requirements into clean, black-and-white UML diagrams as **hand-written SVG**, exported to **white-background PNG** ready to paste into Word. Covers use case, class, sequence, activity, state, ER, and deployment diagrams.
+
 给软件工程、数据库等课程实验题画 UML 图的 Agent Skill。输入题目需求文字，输出**规整、白底、可直接粘进 Word** 的图：用例图、类图、顺序图、活动图、状态图、ER 图、部署图。
+
+![出图示例：图书馆借阅系统用例图](docs/preview.png)
+
+上图由本技能生成（`docs/preview.svg`，渲染脚本产出 `docs/preview.png`）：参与者、系统边界、用例椭圆、«include» 虚线 + 开放箭头，全部正交或直线绘制。
 
 ## 特点
 
@@ -19,11 +25,26 @@ SKILL.md                     技能主文件：铁律、工作流、自检清单
 references/uml-elements.md   七种图的元素画法、坐标公式、需求→元素映射表
 scripts/render_svg.ps1       SVG → 白底 PNG（Edge 无头截图 + 白底校验）
 assets/template.svg          起手模板（白底、菱形、箭头、虚线现成写法）
+docs/preview.svg             示例图源文件（README 预览用）
 ```
+
+## 安装
+
+把整个仓库放进你的 skills 目录，**文件夹名必须与 `SKILL.md` 里的 `name` 一致**（`experiment-drawing`）：
+
+```bash
+# 方式一：直接克隆（目录名天然正确）
+git clone https://github.com/Ilinghaha/experiment-drawing.git <你的 skills 目录>/experiment-drawing
+
+# 方式二：已经克隆过，做软链接
+ln -s /path/to/experiment-drawing <你的 skills 目录>/experiment-drawing
+```
+
+Windows 下软链接需要管理员权限，直接复制文件夹也可以，只要保证目录名是 `experiment-drawing`。
 
 ## 使用
 
-把整个文件夹放进你的 skills 目录，然后直接提需求，例如：
+装好后直接提需求，例如：
 
 > 某图书借阅管理系统……试画出该系统的类图。
 
