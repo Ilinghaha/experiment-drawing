@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900">
+<!-- 实验画图 · 起手模板
+     铁律：第一行白底；全黑 1.2 线宽；fill="none"；Microsoft YaHei；正文 16 / 标题 18
+     画布 900-1100 x 800-1150（A4 竖版比例）；四边留白 30-60
+     复制本文件后：改 width/height、改图元坐标、删掉本注释 -->
+<rect width="1000" height="900" fill="#FFFFFF"/>
+
+<!-- 标题（可选，居中于画布上方，字号 18） -->
+<text x="500" y="46" font-family="Microsoft YaHei" font-size="18" text-anchor="middle" fill="#000">图标题</text>
+
+<!-- 示例：矩形框（类框 / 状态框 / 泳道都用它，注意 rx 默认不圆角） -->
+<rect x="80" y="100" width="240" height="120" fill="none" stroke="#000" stroke-width="1.2"/>
+
+<!-- 示例：直线与正交折线 -->
+<line x1="320" y1="160" x2="440" y2="160" stroke="#000" stroke-width="1.2"/>
+<polyline points="440,160 440,240 560,240" fill="none" stroke="#000" stroke-width="1.2"/>
+
+<!-- 示例：开放箭头（手画，勿用 marker） -->
+<polyline points="548,234 560,240 548,246" fill="none" stroke="#000" stroke-width="1.2"/>
+
+<!-- 示例：标准菱形（判定用，四顶点在对角线上） -->
+<polygon points="620,200 680,232 620,264 560,232" fill="none" stroke="#000" stroke-width="1.2"/>
+
+<!-- 示例：空心三角（泛化箭头，边长约 18-20） -->
+<polygon points="400,400 411,418 389,418" fill="none" stroke="#000" stroke-width="1.2"/>
+
+<!-- 示例：虚线（«include» / 返回消息 / 生命线） -->
+<line x1="120" y1="360" x2="360" y2="360" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+
+<!-- 示例：文字 -->
+<text x="120" y="440" font-family="Microsoft YaHei" font-size="16" fill="#000">正文 16px</text>
+<text x="120" y="470" font-family="Microsoft YaHei" font-size="13" fill="#000">小标签 13px：1  0..*  «include»</text>
+</svg>

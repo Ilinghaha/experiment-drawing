@@ -1,0 +1,9 @@
+# 渲染产物与本地杂项
+*.png
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
